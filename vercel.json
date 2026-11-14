@@ -1,0 +1,45 @@
+{
+  "redirects": [
+    {
+      "source": "/about",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/about.html",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/contact",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/contact.html",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/portfolio",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/portfolio.html",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/resume",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/resume.html",
+      "destination": "/",
+      "permanent": true
+    }
+  ]
+}
+
