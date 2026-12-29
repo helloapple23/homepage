@@ -1,13 +1,11 @@
 # Lars Rosevink
 
-Minimalistische persoonlijke homepage met links naar Racket Rating Calculator, Verse en LinkedIn.
+Persoonlijke homepage met een introductie, projecten en contactgegevens. Bezoekers kunnen Nederlands of Engels kiezen en wisselen tussen lichte en donkere weergave.
 
-Statische HTML en CSS. Geen installatie, build, externe lettertypen, scripts of tracking nodig.
+- `index.html` bevat de pagina en de vertalingen van de vaste teksten.
+- `style.css` bevat de vormgeving en lokaal ingesloten lettertypen.
+- `homepage.js` regelt taal, thema en het kopiëren van het e-mailadres.
+- `portrait.webp` is het portret op de homepage.
+- `vercel.json` stuurt oude profielpagina’s door naar de homepage.
 
-- `index.html`: inhoud en projectlinks
-- `style.css`: responsive vormgeving
-- `vercel.json`: permanente redirects van oude profielpagina's
-- Oude HTML-pagina's bevatten ook een redirect voor andere statische hosts.
-
-Publicatie verloopt via de bestaande GitHub-integratie. Eerdere versies blijven beschikbaar in de Git-geschiedenis.
-
+Open `index.html` lokaal om de pagina te bekijken. Er is geen installatie of build nodig. Publicatie verloopt via de bestaande GitHub-integratie met Vercel.
